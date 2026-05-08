@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex & Excelencia | Estudio Jurídico Profesional</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Roboto', sans-serif; color: #333; }
+        h1, h2, h3, .navbar-brand { font-family: 'Playfair Display', serif; }
+        
+        .bg-dark-blue { background-color: #0a192f; }
+        .text-gold { color: #c5a059; }
+        .btn-gold { background-color: #c5a059; color: white; border: none; transition: 0.3s; }
+        .btn-gold:hover { background-color: #a38446; color: white; }
+
+        /* WhatsApp Flotante */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            background-color: #128c7e;
+            color: #FFF;
+            transform: scale(1.1);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), 
+                        url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .service-card, .stat-card {
+            border: none;
+            transition: transform 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom: 3px solid #c5a059;
+        }
+
+        .stats-banner { background-color: #0a192f; color: white; padding: 60px 0; border-top: 4px solid #c5a059; }
+        .footer { background-color: #050c16; color: #adb5bd; padding: 60px 0; }
+        section { scroll-margin-top: 70px; }
+    </style>
+</head>
+<body>
+
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/51987654321" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-blue sticky-top">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="#"><i class="fas fa-balance-scale me-2 text-gold"></i>LEX & EXCELENCIA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-uppercase fw-bold small mx-2" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase fw-bold small mx-2" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase fw-bold small mx-2" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase fw-bold small mx-2" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase fw-bold small mx-2" href="#contacto">Contacto</a></li>
+                </ul>
+                <a href="#contacto" class="btn btn-gold ms-lg-3 px-4">Consulta Gratuita</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="container text-center text-md-start">
+            <div class="col-md-7">
+                <h1 class="display-3 mb-4">Compromiso Legal, <span class="text-gold">Resultados Reales.</span></h1>
+                <p class="lead mb-5">Defendemos sus derechos con una estrategia jurídica sólida y personalizada.</p>
+                <div class="d-flex flex-column flex-md-row gap-3">
+                    <a href="#servicios" class="btn btn-gold btn-lg px-5">Nuestras Áreas</a>
+                    <a href="#contacto" class="btn btn-outline-light btn-lg px-5">Agendar Cita</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h6 class="text-gold text-uppercase fw-bold">Sobre la Firma</h6>
+                    <h2 class="display-5 mb-4">Excelencia Jurídica a su Servicio</h2>
+                    <p class="text-muted mb-4">Fundado bajo los principios de ética y rigor jurídico, nuestro estudio se ha consolidado como un referente en la defensa de intereses complejos.</p>
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <h5 class="fw-bold"><i class="fas fa-check-circle text-gold me-2"></i> Misión</h5>
+                            <p class="small text-muted">Brindar soluciones legales innovadoras que aseguren la tranquilidad de nuestros clientes.</p>
+                        </div>
+                        <div class="col-6">
+                            <h5 class="fw-bold"><i class="fas fa-eye text-gold me-2"></i> Visión</h5>
+                            <p class="small text-muted">Ser la firma líder reconocida por su integridad y éxito en litigios de alta complejidad.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="img-fluid shadow-lg rounded" alt="Oficina">
+                        <div class="bg-gold p-4 position-absolute bottom-0 start-0 m-3 text-white d-none d-md-block">
+                            <h3 class="mb-0">20+</h3>
+                            <p class="mb-0 small text-uppercase">Años de Trayectoria</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner de Estadísticas -->
+    <section class="stats-banner text-center">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-gold">1,500+</h2>
+                    <p class="text-uppercase small">Casos Ganados</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-gold">500+</h2>
+                    <p class="text-uppercase small">Clientes Felices</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-gold">15</h2>
+                    <p class="text-uppercase small">Especialistas</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-gold">98%</h2>
+                    <p class="text-uppercase small">Efectividad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Áreas de Práctica -->
+    <section id="servicios" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-gold text-uppercase fw-bold">Especialidades</h6>
+                <h2 class="display-5">Nuestras Áreas de Práctica</h2>
+                <hr class="mx-auto" style="width: 60px; height: 3px; background-color: #c5a059;">
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="card service-card h-100 p-4 shadow-sm">
+                        <div class="card-body">
+                            <i class="fas fa-gavel fa-3x text-gold mb-3"></i>
+                            <h4 class="card-title">Derecho Civil</h4>
+                            <p class="card-text text-muted">Contratos, propiedad, indemnizaciones y asesoría en litigios civiles.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card h-100 p-4 shadow-sm">
+                        <div class="card-body">
+                            <i class="fas fa-users fa-3x text-gold mb-3"></i>
+                            <h4 class="card-title">Derecho de Familia</h4>
+                            <p class="card-text text-muted">Divorcios, pensiones de alimentos, tenencia y herencias.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card h-100 p-4 shadow-sm">
+                        <div class="card-body">
+                            <i class="fas fa-briefcase fa-3x text-gold mb-3"></i>
+                            <h4 class="card-title">Derecho Corporativo</h4>
+                            <p class="card-text text-muted">Constitución de empresas y cumplimiento normativo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-5 bg-dark-blue text-white">
+        <div class="container py-5 text-center">
+            <h2 class="display-6 mb-5">Opiniones de nuestros clientes</h2>
+            <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <p class="lead italic">"Excelente trato y profesionalismo. Resolvieron mi caso en tiempo récord."</p>
+                        <h6 class="text-gold mt-3">- Carlos Rodríguez</h6>
+                    </div>
+                    <div class="carousel-item">
+                        <p class="lead">"El asesoramiento para mi empresa fue clave para nuestra expansión."</p>
+                        <h6 class="text-gold mt-3">- Ana Martínez, CEO VentWeb</h6>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <h2 class="display-6 mb-4">Solicite una Consulta</h2>
+                    <p class="mb-4 text-muted">Complete el formulario y un especialista lo contactará pronto.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="icon bg-dark-blue text-gold p-3 rounded-circle me-3"><i class="fas fa-phone"></i></div>
+                        <div><p class="mb-0 fw-bold">Llámenos</p><p class="mb-0">+51 987 654 321</p></div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="icon bg-dark-blue text-gold p-3 rounded-circle me-3"><i class="fas fa-envelope"></i></div>
+                        <div><p class="mb-0 fw-bold">Email</p><p class="mb-0">contacto@lexexcelencia.com</p></div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <form class="bg-white p-5 shadow-sm rounded border-top border-gold border-4">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Nombre</label>
+                                <input type="text" class="form-control rounded-0" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Correo</label>
+                                <input type="email" class="form-control rounded-0" required>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-gold w-100 py-3 fw-bold">ENVIAR CONSULTA</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white mb-4">LEX & EXCELENCIA</h5>
+                    <p>Ética y rigor legal para proteger lo que más le importa.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white mb-4">Horario</h5>
+                    <p>Lun - Vie: 9am - 6pm</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white mb-4">Sede</h5>
+                    <p><i class="fas fa-map-marker-alt text-gold me-2"></i> Av. Principal 123, San Isidro</p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center small">
+                &copy; 2026 Estudio Jurídico Lex & Excelencia.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
